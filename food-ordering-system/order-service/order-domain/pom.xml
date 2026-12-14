@@ -16,6 +16,7 @@
     <modules>
         <module>order-application-service</module>
         <module>order-domain-core</module>
+        <module>order-messaging</module>
     </modules>
 
     <properties>
